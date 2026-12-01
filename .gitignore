@@ -1,0 +1,7 @@
+# Puzzle inputs are personal; Advent of Code asks that they not be shared
+input.txt
+
+# Compiled binaries
+solution
+*.o
+*.dSYM/
